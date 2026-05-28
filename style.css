@@ -1,0 +1,145 @@
+/* ============================================
+   CASINO UNIVERSITARIO - ESTILOS PERSONALIZADOS
+   ============================================ */
+
+/* ----- Variables de colores ----- */
+:root {
+    --color-primary: #0d6efd;      /* Azul Bootstrap */
+    --color-warning: #ff9800;        /* Naranja del menú del día */
+    --color-danger: #dc3545;       /* Rojo del botón reportar */
+    --color-success: #198754;      /* Verde de precios */
+}
+
+/* ----- Estilos generales ----- */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f8f9fa;
+    padding-top: 70px; /* Espacio para navbar fijo */
+}
+
+/* ----- Contenido principal ----- */
+.main-content {
+    max-width: 600px; /* Ancho máximo tipo móvil */
+}
+
+/* ----- Navbar ----- */
+.navbar-brand {
+    font-size: 1.1rem;
+}
+
+/* ----- Hero Section (Menú del Día) ----- */
+.hero-section .card {
+    background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%) !important;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+}
+
+.hero-section h3 {
+    font-size: 1.4rem;
+}
+
+.hero-section h2 {
+    font-size: 2rem;
+}
+
+/* ----- Tabs de categorías ----- */
+.categorias-tabs .btn {
+    white-space: nowrap;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+/* Tab activo: azul con texto blanco */
+.active-tab {
+    background-color: var(--color-primary) !important;
+    color: white !important;
+    border-color: var(--color-primary) !important;
+}
+
+/* ----- Cards de productos ----- */
+.producto-card {
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efecto hover en cards */
+.producto-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Precios en verde */
+.precio {
+    font-size: 1.1rem;
+    white-space: nowrap;
+}
+
+/* ----- Badges de advertencia ----- */
+.badge {
+    font-size: 0.75rem;
+    padding: 0.4em 0.8em;
+    border-radius: 8px;
+}
+
+/* ----- Botón Reportar Error ----- */
+.reportar-section .btn {
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.reportar-section .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(220, 53, 69, 0.4) !important;
+}
+
+/* ----- Modal de reporte ----- */
+#modalReporte .modal-content {
+    border-radius: 16px;
+    border: none;
+}
+
+#modalReporte .form-control {
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+}
+
+#modalReporte .form-control:focus {
+    border-color: var(--color-danger);
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+/* ----- Footer ----- */
+footer {
+    margin-top: auto;
+}
+
+/* ----- Scroll horizontal para tabs en móvil ----- */
+.categorias-tabs {
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Firefox */
+}
+
+.categorias-tabs::-webkit-scrollbar {
+    display: none; /* Chrome/Safari */
+}
+
+/* ----- Responsive: Tablets y Desktop ----- */
+@media (min-width: 768px) {
+    .main-content {
+        max-width: 700px;
+    }
+
+    .hero-section h3 {
+        font-size: 1.8rem;
+    }
+
+    .hero-section h2 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .main-content {
+        max-width: 800px;
+    }
+}
